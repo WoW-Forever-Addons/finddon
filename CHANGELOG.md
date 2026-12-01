@@ -1,5 +1,9 @@
 # Changes
 
+## 0.7.1
+
+- **Data update:** NPCs and vendor goods from the latest sources (ForeverDB 0.79.0, All The Things) and from what our players saw at vendors; new Forever profession trainers are listed.
+
 ## 0.7.0
 
 - **What a vendor sells, with prices:** click a vendor in the list and a narrow window opens beside the search window with everything it sells: the game's icon, the name in its quality colour and the price. Click another vendor and it shows that one's goods; an NPC without goods closes it.
