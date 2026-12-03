@@ -1,5 +1,9 @@
 # Changes
 
+## 0.7.2
+
+- **Data update:** NPCs and vendor goods from the latest sources (All The Things, ForeverDB 0.81.1) and from what our players saw at vendors.
+
 ## 0.7.1
 
 - **Data update:** NPCs and vendor goods from the latest sources (ForeverDB 0.79.0, All The Things) and from what our players saw at vendors; new Forever profession trainers are listed.

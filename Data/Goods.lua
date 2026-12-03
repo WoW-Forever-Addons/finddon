@@ -7,7 +7,7 @@
 -- One line per item: item^name^group^vendors^vendors with limited supply^price^stack  (vendors: NPC ids, four base 36
 -- digits each; groups: Data.lua; price: copper for one purchase of `stack` pieces, empty = no price in money known)
 local _, ns = ...
-ns.GOODS_COUNT = 2429
+ns.GOODS_COUNT = 2428
 ns.GOODS_DATA = [==[
 25^Worn Shortsword^^5eg0^^35^
 35^Bent Staff^^5eg0^^47^
@@ -378,7 +378,6 @@ ns.GOODS_DATA = [==[
 3735^Recipe: Hot Lion Chops^z^02ox^09g5^1800^
 3770^Mutton Chop^m^00ra014o01tp01uc026602c102dt02k002lk02mr02ox02sl02ux02zt02zu0319031b0320035g037t03ou03rf03rj03rv03ry03tm03xz03yc04bv04c404j205cg05ch05ci05rx05yr05yt05yw064l069p077w08ku08mr09es09v509ve09zz0ba80bjn0bjo0bo40bo50bpi5kif5t3y^^500^5
 3771^Wild Hog Shank^m^00ra014o01tp01uc026602c102dt02k002lk02mr02ox02sl02ux02zt02zu0319031b0320035g037t03ou03rf03rj03rv03ry03tm03xz03yc04bv04c404j205cg05ch05ci05rx05yr05yt05yw064l069p077w08ku08mr09es09v509ve09zz0ba80bjn0bjo0bo40bo50bpi5kif5t3y^^1000^5
-3777^Lethargy Root^t^02wz^^40^
 3827^Mana Potion^^^01u401ww0264027403s309g55n3y^480^
 3857^Coal^t^00ac00ly00qo00rh00vw00zq014g01ay01u501uh0262026d0270027302bb02be02f102fz02l802la02lj02ol02re02wz031u031v039h03a803ab03ip03jp03jr03on03rh03s103xo03zf046b0494049604hl04uy04v004v1064r06a906ap06b406gb06w6072z07fo08mq08mt099y09a409g509zh09zx09zy0ba80bdd0bpk0bpn0cmw5edl5hyz^^500^
 3889^Russet Hat^^00vv010e010i0133027502dw02k302k4037z03z704hp06an07xx5i1d5u7n^^7922^
@@ -582,12 +581,12 @@ ns.GOODS_DATA = [==[
 7228^Tigule and Foror's Strawberry Ice Cream^^050g0b680b690buh0bui^^500^5
 7289^Pattern: Black Whelp Cloak^z^^022x^650^
 7290^Pattern: Red Whelp Gloves^z^^022f^1600^
-7337^The Rock^^02755efz^^1000000^
-7338^Mood Ring^^02755efz^^10000^
-7339^Miniscule Diamond Ring^^02755efz^^250000^
-7340^Flawless Diamond Solitaire^^02755efz^^500000^
-7341^Cubic Zirconia Ring^^02755efz^^50000^
-7342^Silver Piffeny Band^^02755efz^^100000^
+7337^The Rock^^02755efc5efz^^1000000^
+7338^Mood Ring^^02755efc5efz^^10000^
+7339^Miniscule Diamond Ring^^02755efc5efz^^250000^
+7340^Flawless Diamond Solitaire^^02755efc5efz^^500000^
+7341^Cubic Zirconia Ring^^02755efc5efz^^50000^
+7342^Silver Piffeny Band^^02755efc5efz^^100000^
 7361^Pattern: Herbalist's Gloves^z^^056z^1800^
 7362^Pattern: Earthen Leather Shoulders^z^^02q9^2000^
 7371^Heavy Quiver^y^^00zr03ju065k^2000^
