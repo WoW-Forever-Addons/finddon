@@ -1,5 +1,9 @@
 # Changes
 
+## 0.7.3
+
+- **Data update:** NPCs and vendor goods from the latest sources (All The Things, ForeverDB 0.86.0) and from what our players saw at vendors, among them new vendors and the Nifty Stopwatch at Lotwil Veriatus.
+
 ## 0.7.2
 
 - **Data update:** NPCs and vendor goods from the latest sources (All The Things, ForeverDB 0.81.1) and from what our players saw at vendors.
