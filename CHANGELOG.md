@@ -1,5 +1,10 @@
 # Changes
 
+## 0.7.4
+
+- **Data update:** NPCs and vendor goods from the latest sources (All The Things, ForeverDB 0.89.0) and from what our players saw, among them the new junior gathering trainers of the starting areas.
+- **Shared Don library:** updated to the current version of the Don addons (number fields in the options, tidier option pages).
+
 ## 0.7.3
 
 - **Data update:** NPCs and vendor goods from the latest sources (All The Things, ForeverDB 0.86.0) and from what our players saw at vendors, among them new vendors and the Nifty Stopwatch at Lotwil Veriatus.
