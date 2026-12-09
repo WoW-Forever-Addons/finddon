@@ -1,5 +1,9 @@
 # Changes
 
+## 0.7.5
+
+- **Data update:** NPCs and vendor goods from the latest sources (All The Things of 9 December, ForeverDB 0.90.0) and from what our players saw.
+
 ## 0.7.4
 
 - **Data update:** NPCs and vendor goods from the latest sources (All The Things, ForeverDB 0.89.0) and from what our players saw, among them the new junior gathering trainers of the starting areas.

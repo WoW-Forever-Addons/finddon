@@ -7,7 +7,7 @@
 -- One line per item: item^name^group^vendors^vendors with limited supply^price^stack  (vendors: NPC ids, four base 36
 -- digits each; groups: Data.lua; price: copper for one purchase of `stack` pieces, empty = no price in money known)
 local _, ns = ...
-ns.GOODS_COUNT = 2466
+ns.GOODS_COUNT = 2494
 ns.GOODS_DATA = [==[
 25^Worn Shortsword^^5eg0^^35^
 35^Bent Staff^^5eg0^^47^
@@ -257,8 +257,8 @@ ns.GOODS_DATA = [==[
 2495^Walking Stick^^001i00zd01b601nc01qx02b902dh02fv02k202mp02s9039j03ik03xq08015hx75iml5imm5x0j^^504^
 2504^Worn Shortbow^^010109a50md95eg05qz2^^29^
 2505^Polished Shortbow^^010109a50md95qz2^^60^
-2506^Hornwood Recurve Bow^^00xa0101014j02fx02rp02sa03jk080109a50b190md95iml5qz2^^285^
-2507^Laminated Recurve Bow^^00xa0101014j01ac01av02fx02mp02ow02rp02sa031r038r03jk07d907dd080109a50b190md95iml^^1751^
+2506^Hornwood Recurve Bow^^00xa0101014j02fx02rp02sa080109a50b190md95iml5qz2^^285^
+2507^Laminated Recurve Bow^^00xa0101014j01ac01av02fx02mp02ow02rp02sa031r038r07d907dd080109a50b190md95iml^^1751^
 2509^Ornate Blunderbuss^^00yj0101014t02b902bu02di02ka02ow03jv03yb0492065k07db5qz2^^414^
 2510^Solid Blunderbuss^^00yj02bu02di03jv03yb04925qz2^^41^
 2511^Hunter's Boomstick^^0101014t01au02b902bu02ds02ka02ow065k07db^^1324^
@@ -321,8 +321,8 @@ ns.GOODS_DATA = [==[
 3023^Large Bore Blunderbuss^^0101014l01au02bu02ct02ds02ka03jv03rt03yb069v07d807db08mo5l1y^^3771^
 3024^BKP 2700 "Enforcer"^^0101014l02bu02ct02ka03jv03rt03yb069v07d807db08mo5l1y^^7098^
 3025^BKP 42 "Ultra"^^069v07d808mo5l1y^^18478^
-3026^Reinforced Bow^^006c01010102014j01ac01av026v02br02ka02mp02mq02ow031r037x038r03jk03jw03rw03ya07d807d907db07dc07dd07df09a50b190md9^^3812^
-3027^Heavy Recurve Bow^^006c01010102014j026v02br02ka02mq037x03jk03jw03rw03ya07d807db07dc07df09a50b190md9^^6349^
+3026^Reinforced Bow^^006c01010102014j01ac01av026v02br02ka02mp02mq02ow031r037x038r03jw03rw03ya07d807d907db07dc07dd07df09a50b190md9^^3812^
+3027^Heavy Recurve Bow^^006c01010102014j026v02br02ka02mq037x03jw03rw03ya07d807db07dc07df09a50b190md9^^6349^
 3030^Razor Arrow^^006b006c00ke00lx00vx00zp00zr010101020148014c014j014m01lw01up025v025y0260026c026v028s02br02k102l202mq02qd0322037u037x039t03ij03ju03jw03rg03rw03s003xp03ya04ng064m065k06a306ga07d807db07dc07df08im08wz099x09a309a509g609zz0a000b190ba80bpi0dku0md90xhv5hg75hg95kic^^300^200
 3033^Solid Shot^^006b00ke00vx00zp01010148014c014l01au01lw01up022l025v025y0260026c028s02bu02ct02ds02k102ka02l202qd0322037u039t03ij03jv03rg03rt03s003xp03yb04ng064m069v06a306ga07d807db08im08mo08wz099x09a309g609zz0a000ba80bpi0xhv5hg75hg95kic5l1y^^300^200
 3107^Keen Throwing Knife^^006b00ke00lz00vx00zp0148014c01lw01up025v025y0260026c028s02k102l202mp02p602qd0322035e035g037u038r039n03jk03rg03s003xp03y8064m06a306ga08im08wz099x09a309g609zz0a000ba80bpi0xhv5hg75hg95kic^^1830^
@@ -333,11 +333,11 @@ ns.GOODS_DATA = [==[
 3137^Deadly Throwing Axe^^006b00ke00vx00zp0148014c01lw01up025v025y0260026c028s02k102l202mp02qd0322037u038r039n03jk03rg03s003xp03y8064m06a306ga08im08wz099x09a309g609zz0a000ba80bpi0xhv5hg75hg95kic^^7593^
 3355^Wild Steelbloom^t^^00ng0106010h035f03ri06ep0bge^200^
 3356^Kingsblood^t^^00ng0106010h035f03ri06ep0bge^120^
-3357^Liferoot^t^^00ng010h035f03ri06ep0bge^300^
+3357^Liferoot^t^^00ng0106010h035f03ri06ep0bge^300^
 3358^Khadgar's Whisker^t^^0bge^700^
 3371^Empty Vial^t^001u00ll00nf00ng00qm00qo00rb00rh00vw00yq00yx00zq010h010t010u014d014g014h014p01b001mu01u401u501uh01ww01wx020u02620264026d027402bm02bq02dl02du02f302g002gj02km02l002lj02ml02oq02oy02p702qe02qk02qn02qs02qx02se02wz031u031v031w0329038i0394039e039h03ip03jd03k203k703on03rh03s103s303xo03yq03zf03zl03zu048v04be04hl04v1058b064r06a906al06am06b506b606ep06gb06w607fo08ms08mt099y09a409aj09g509zh09zx09zy0bgf0bpj0bpn5g9k5hg95i0l5i3m5l1s^^20^5
 3372^Leaded Vial^t^00ll00ng00qm00qo00rb00rh00vw00yx00zq010h010t010u014d014g014h01u401u501uh01ww01wx020u02620264026d027402bm02bq02du02f302km02l002lj02ml02oy02p702qe02qk02qn02qs02qx02wz031u031v031w03290394039e039h03ip03jd03k203k703on03rh03s103s303xo03yq03zf03zl03zu048v04be04hl04v1058b064r06a906al06am06b506b606ep06gb06w607fo08ms08mt099y09a409aj09g509zh09zx09zy0bgf0bpj0bpn5hg95i0l5i3m5l1s^^200^5
-3385^Lesser Mana Potion^^^010b01wx025x02f2031w035f0aec0bgf^120^
+3385^Lesser Mana Potion^^014d01u401ww0264039e03zu06al06b506b6^010b01wx025x02f2031w035f0aec0bgf0msh^120^
 3419^Red Rose^^0106010702bq^^500^
 3420^Black Rose^^0106010702bq^^5000^
 3421^Simple Wildflowers^^0106010702bq^^200^
@@ -379,7 +379,7 @@ ns.GOODS_DATA = [==[
 3735^Recipe: Hot Lion Chops^z^02ox^09g5^1800^
 3770^Mutton Chop^m^00ra014o01tp01uc026602c102dt02k002lk02mr02ox02sl02ux02zt02zu0319031b0320035g037t03ou03rf03rj03rv03ry03tm03xz03yc04bv04c404j205cg05ch05ci05rx05yr05yt05yw064l069p077w08ku08mr09es09v509ve09zz0ba80bjn0bjo0bo40bo50bpi5kif5t3y^^500^5
 3771^Wild Hog Shank^m^00ra014o01tp01uc026602c102dt02k002lk02mr02ox02sl02ux02zt02zu0319031b0320035g037t03ou03rf03rj03rv03ry03tm03xz03yc04bv04c404j205cg05ch05ci05rx05yr05yt05yw064l069p077w08ku08mr09es09v509ve09zz0ba80bjn0bjo0bo40bo50bpi5kif5t3y^^1000^5
-3827^Mana Potion^^^01u401ww0264027403s309g55n3y^480^
+3827^Mana Potion^^^01u401ww0264027403s309g50msh5n3y^480^
 3857^Coal^t^00ac00ly00qo00rh00vw00zq014g01ay01u501uh0262026d0270027302bb02be02f102fz02l802la02lj02ol02re02wz031u031v039h03a803ab03ip03jp03jr03on03rh03s103xo03zf046b0494049604hl04uy04v004v1064r06a906ap06b406gb06w6072z07fo08mq08mt099y09a409g509zh09zx09zy0ba80bdd0bpk0bpn0cmw585r5edl5hyz^^500^
 3889^Russet Hat^^00vv010e010i0133027502dw02k302k4037z03z704hp06an07xx5i1d5u7n^^7922^
 3890^Studded Hat^^00vv010e010i010o013302k302k4039o03yh04ho06an5i1d5u7n^^10201^
@@ -397,17 +397,17 @@ ns.GOODS_DATA = [==[
 4341^Yellow Dye^t^00rh00vw00zq011f014e014y01ag01ui0224022502260228022x022y022z02620268026b026d027202bh02dv02e002lg02li02lj02ot02wz031u031v031y037s038d039d039h03ip03j503jh03on03s103yg03z603zf04al04gn04hl04l404v1052f052g052m052o056z06240626064k064r06a906ao06gb06p506w608mt08x1095u099y09a409g509zh09zi09zj09zw09zx09zy0bp90bpn5hz35i3p5l22^^500^
 4342^Purple Dye^t^00rh00vw00zq011f014e014y01ag01ui0224022502260228022x022y022z02620268026b026d027202bh02dv02e002lg02li02lj02ot02wz031u031v031y037s038d039d039h03ip03j503jh03on03s103yg03z603zf04al04gn04hl04l404v1052f052g052m052o056z06240626064k064r06a906ao06gb06p506w608mt08x1095u099y09a409g509zh09zi09zj09zw09zx09zy0bp90bpn5hz35i3p5l22^^2500^
 4355^Pattern: Icy Cloak^z^^01u5052f^1500^
-4357^Rough Blasting Powder^t^^014801b2022i022j022k022l022n022o02f102mt02p303fp03jf03zr049b056y058906p206p307d408mp0bal5hyz5l1x^16^
+4357^Rough Blasting Powder^t^^014801b2022i022j022k022l022n022o02f102mt02p303fp03jf03zr049b056y058906p206p307d408mp0bal5hyz5i3n5l1x^16^
 4361^Copper Tube^t^^014801b2022i022j022k022l022n022o02f102mt02p303fp03jf03zr049b056y058906p206p307d408mp0bal^480^
-4363^Copper Modulator^t^^014801b2022i022j022k022l022n022o02f102mt02p303fp03jf03zr049b056y058906p206p307d408mp0bal^200^
-4364^Coarse Blasting Powder^t^^014801b2022i022j022k022l022n022o02f102mt02p303fp03jf03zr049b056y058906p206p307d408mp0bal5hyz5l1x^48^
+4363^Copper Modulator^t^^014801b2022i022j022k022l022n022o02f102mt02p303fp03jf03zr049b056y058906p206p307d408mp0bal5hyz^200^
+4364^Coarse Blasting Powder^t^^014801b2022i022j022k022l022n022o02f102mt02p303fp03jf03zr049b056y058906p206p307d408mp0bal5hyz5i3n5l1x^48^
 4371^Bronze Tube^t^^014801b2022i022j022k022l022n022o02f102mt02p303fp03jf03zr049b056y058906p206p307d408mp0bal5i3n^800^
 4378^Heavy Dynamite^t^^02gc^1400^
-4382^Bronze Framework^t^^014801b2022i022j022k022l022n022o02f102mt02p303fp03jf03zr049b056y058906p206p307d408mp0bal5hyz5l1x^2400^
+4382^Bronze Framework^t^^014801b2022i022j022k022l022n022o02f102mt02p303fp03jf03zr049b056y058906p206p307d408mp0bal5hyz^2400^
 4389^Gyrochronatom^t^^014801b2022i022j022k022l022n022o02f102mt02p303fp03jf03zr049b056y058906p206p307d408mp0bal^3000^
 4399^Wooden Stock^t^00qo00rh00vw00zq0148014g01b201u501uh022i022j022k022l022n022o0262026d02f102lj02mt02p302wz031u031v039h03fp03ip03jf03on03rh03s103xo03zf03zr049b04hl04v1056y0589064r06a906gb06p206p306w607d407fo08mp08mt099y09a409g509zh09zx09zy0bal0bpn5hyz5i0l5i3n5l1x^^200^
 4400^Heavy Stock^t^00qo00rh00vw00zq0148014g01b201u501uh022i022j022k022l022n022o0262026d02f102lj02mt02p302wz031u031v039h03fp03ip03jf03on03rh03s103xo03zf03zr049b04hl04v1056y0589064r06a906gb06p206p306w607d407fo08mp08mt099y09a409g509zh09zx09zy0bal0bpn5hyz5i0l5i3n5l1x^^2000^
-4404^Silver Contact^t^^014801b2022i022j022k022l022n022o02f102mt02p303fp03jf03zr049b056y058906p206p307d408mp0bal5l1x^100^
+4404^Silver Contact^t^^014801b2022i022j022k022l022n022o02f102mt02p303fp03jf03zr049b056y058906p206p307d408mp0bal^100^
 4419^Scroll of Intellect III^^^0bgf^450^
 4421^Scroll of Protection III^^^09g60bgf^400^
 4422^Scroll of Stamina III^^^0bgf^450^
@@ -689,7 +689,7 @@ ns.GOODS_DATA = [==[
 10728^Pattern: Black Swashbuckler's Shirt^z^^021z^1500^
 10858^Plans: Solid Iron Maul^z^^014v06um072z^3000^
 10938^Lesser Magic Essence^t^^010m02bo02ky039g03k903za04fx04fy0bwb5i3o5ib05ibg^800^
-10940^Strange Dust^t^^010m02bo02ky039g03k903za04fx04fy0bwb5i3o5ib05ibg^800^
+10940^Strange Dust^t^^010m02bo02ky039g03k903za04fx04fy0bwb5hz15i3o5ib0^800^
 11020^Evergreen Pouch^^0395062v070f^^10000^
 11022^Packet of Tharlendris Seeds^^0395062v070f^^1000^
 11023^Ancona Chicken^^051w^^10000^
@@ -709,7 +709,7 @@ ns.GOODS_DATA = [==[
 11304^Fine Longbow^^^006c014j01ac01av02ow02q607d907db07dd^4861^
 11305^Dense Shortbow^^^026v031r03rw07db07dc07df0b190bge^25814^
 11306^Sturdy Recurve^^^010202br02mq037x03jw03ya0bge^19467^
-11307^Massive Longbow^^^010202br03jw03ya^67952^
+11307^Massive Longbow^^^010202br02mq03jw03ya^67952^
 11308^Sylvan Shortbow^^^037x07d809a50bge^78828^
 11362^Medium Quiver^y^006c00lx00xa00zr01010102014j014m01ac01av026v02br02fx02mp02mq02ow02rp02sa031r037x038r03ju03jw03rw03ya04ng065k07d807d907db07dc07dd07df080109a50b190dku0md9^^1000^
 12162^Plans: Hardened Iron Shortsword^z^^026z02l80494^3000^
@@ -1514,6 +1514,9 @@ ns.GOODS_DATA = [==[
 226788^Feralheart Bands^^4xpr^^68795^
 226796^Feralheart Wristguards^^4xpr^^70911^
 226830^Darkmantle Bracers^^4xpr^^69306^
+226885^Beastmaster's Bindings^^4xpp^^83168^
+226949^Virtuous Bracers^^4xpr^^57776^
+226953^Virtuous Wraps^^4xpr^^58616^
 226970^Soulforge Bracers^^4xpr^^102048^
 226971^Soulforge Belt^^4xpr^^102410^
 226975^Soulforge Gauntlets^^4xpr^^82655^
@@ -2062,6 +2065,14 @@ ns.GOODS_DATA = [==[
 272551^Premier Felweave Bracers^^09vc^^^
 272552^Premier Felweave Boots^^09vc^^^
 272553^Premier Felweave Gloves^^09vc^^^
+272562^Premier Satin Cowl^^09vc^^^
+272563^Premier Satin Trousers^^09vc^^^
+272564^Premier Satin Vestments^^09vc^^^
+272565^Premier Satin Shoulderpads^^09vc^^^
+272566^Premier Satin Sash^^09vc^^^
+272567^Premier Satin Cuffs^^09vc^^^
+272568^Premier Satin Boots^^09vc^^^
+272569^Premier Satin Gloves^^09vc^^^
 272578^Premier Sergeant's Cloak^^09vd^^^
 272579^Premier Mortarplate Bracers^^09vc^^^
 272589^Premier Sergeant's Cape^^09vd^^^
@@ -2080,13 +2091,21 @@ ns.GOODS_DATA = [==[
 272603^Premier High Warlord's War Staff^^0b91^^^
 272604^Premier High Warlord's Greatsword^^0b91^^^
 272608^Premier Shadowhide Walkers^^09vc^^^
+272611^Premier Silken Walkers^^09vc^^^
+272619^Premier Silken Handwraps^^09vc^^^
 272630^Premier Felweave Legguards^^09vc^^^
+272634^Premier Silken Tunic^^09vc^^^
 272637^Premier Mortarplate Shoulders^^09vc^^^
 272640^Premier Chain Shoulders^^09vc^^^
 272643^Premier Felweave Cowl^^09vc^^^
+272649^Premier Silken Hood^^09vc^^^
+272650^Premier Silken Mantle^^09vc^^^
 272656^Premier Lunarhide Leggings^^09ux^^^
+272657^Premier Dreadweave Legguards^^09ux^^^
+272663^Premier Silken Legguards^^09vc^^^
 272669^Premier Lunarhide Headguard^^09ux^^^
 272670^Premier Lunarhide Shoulders^^09ux^^^
+272671^Premier Dreadweave Cowl^^09ux^^^
 272677^Premier Mooncloth Hood^^09ux^^^
 272678^Premier Mooncloth Mantle^^09ux^^^
 272680^Premier Magus Mantle^^09vc^^^
@@ -2131,6 +2150,12 @@ ns.GOODS_DATA = [==[
 272743^Premier Chevalier Headguard^^09ux^^^
 272744^Premier Chevalier Leggings^^09ux^^^
 272745^Premier Chevalier Shoulders^^09ux^^^
+272794^Premier Dreadweave Boots^^09ux^^^
+272795^Premier Dreadweave Bracers^^09ux^^^
+272796^Premier Dreadweave Gloves^^09ux^^^
+272797^Premier Dreadweave Belt^^09ux^^^
+272800^Premier Dreadweave Robe^^09ux^^^
+272801^Premier Dreadweave Mantle^^09ux^^^
 272810^Premier Voidcloth Boots^^09ux^^^
 272811^Premier Voidcloth Cuffs^^09ux^^^
 272812^Premier Voidcloth Gloves^^09ux^^^
@@ -2203,6 +2228,7 @@ ns.GOODS_DATA = [==[
 273447^Premier Mooncloth Leggings^^09ux^^^
 273448^Premier Mooncloth Robes^^09ux^^^
 273449^Premier Mooncloth Cord^^09ux^^^
+273450^Premier Silken Cuffs^^09vc^^^
 273636^Chef's Knife^^01as02p5048m04l006kc07t20bdg5ib45kzr^^300^
 273812^Airy Magister's Shirt^^5th4^^650^
 273813^Airy Peacekeeper's Shirt^^5th4^^650^
@@ -2265,6 +2291,7 @@ ns.GOODS_DATA = [==[
 274444^Greater Insignia of the Horde^^09vd^^15000^
 274445^Greater Insignia of the Alliance^^09v10oy5^^15000^
 274491^Pattern: Centaur Hoofwarmers^z^5fbn5fbo^^^
+274706^Reins of the Striped Dawnsaber^^03ne^^200000^
 274740^Quilted Cloak^^5ox2^^4068^
 274741^Rumpled Kilt^^5ox2^^5445^
 274742^Ratchet Wristwraps^^5ox2^^3442^
@@ -2302,6 +2329,7 @@ ns.GOODS_DATA = [==[
 275242^Premier Emboldened Legs Seal^^09ux09vc0ntx^^^
 275243^Premier Emboldened Feet Seal^^09ux09vc0ntx^^^
 275244^Premier Emboldened Belt Seal^^09ux09vc0ntx^^^
+275437^Premier Silken Sash^^09vc^^^
 275580^Pattern: Venomspew Gloves^z^0bpn^^75000^
 275581^Pattern: Venomspew Cord^z^0bpn^^75000^
 275582^Pattern: Venomspew Footpads^z^0bpn^^75000^
@@ -2470,7 +2498,7 @@ ns.GOODS_DATA = [==[
 285289^Plans: Cracked Blacksmith Hammer^z^5bid5i3e^^^
 285290^Plans: Mithril Blacksmith Hammer^z^5bid5i3e^^^
 285291^Plans: Arcanite Blacksmith Hammer^z^5bid5i3e^^^
-285327^Kirin Tor Tabard^^0owv^^250000^
+285327^Kirin Tor Tabard^^0m7c0owv^^250000^
 285359^Warm Apple Juice^^0msr^^4000^5
 285362^Red Wine Glass^^0oy9^^50000^
 287063^Serrated Knife^^^00xa010202br02mq037x03jw03ya5imm^3612^
