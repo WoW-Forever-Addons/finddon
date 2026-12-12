@@ -35,8 +35,8 @@ ns.NPC_DATA = [==[
 226^Morg Gnarltree^Armorer^A^vr^^1431:kidi^4332^
 227^Mabel Solaj^General Goods Vendor^A^vfa^^1431:kncf^4340^
 228^Avette Fellwood^Bowyer^A^vra^^1431:kdch^4334^
-233^Farmer Saldean^^A^vfCbq^^1436:fk8o^1943^
-234^Gryan Stoutmantle^The People's Militia^N^Cbq^^1436:fnd8^1690^
+233^Farmer Saldean^^A^vfq^^1436:fk8o^1943^
+234^Gryan Stoutmantle^The People's Militia^N^q^^1436:fnd8^1690^
 235^Salma Saldean^^A^q^^1436:fo8i^1691^
 237^Farmer Furlbrow^^A^q^^1436:gp5d^1944^
 238^Verna Furlbrow^^A^q^^1436:go5e^1692^
@@ -117,7 +117,7 @@ ns.NPC_DATA = [==[
 472^Fedfennel^^N^x^12^1429:j7atihbdixch^175^
 482^Elling Trias^Master of Cheese^A^q^^1453:idkm^3246^
 483^Elaine Trias^Mistress of Cheese^A^vfq^^1453:igkg^5546^
-491^Quartermaster Lewis^Quartermaster^A^vfaCbq^^1436:ftd4^3342^
+491^Quartermaster Lewis^Quartermaster^A^vfaq^^1436:ftd4^3342^
 503^Lord Malathrom^^N^x^31^1431:5v7k5n806c816v866t8o^10626^
 506^Sergeant Brashclaw^^N^x^18^1436:a98v^383^
 507^Fenros^^N^x^32^1431:h5a8h3augvbbgwc5hacrh0dvhree^11179^
@@ -173,7 +173,7 @@ ns.NPC_DATA = [==[
 836^Durnan Furcutter^Cloth & Leather Armor Merchant^A^vrq^^1426:80ig^3406^
 837^Branstock Khalder^Priest Trainer^A^C5q^^1426:7yih^3401^
 840^Watcher Backus^The Night Watch^A^q^^1431:kqbhk49i^2380^
-843^Gina MacGregor^Trade Supplies^A^vCb^^1436:g0f0^3260^
+843^Gina MacGregor^Trade Supplies^A^v^^1436:g0f0^3260^
 844^Antonio Perelli^Traveling Salesman^A^v^^1429:lpka^4416^
 851^Hannah^^A^q^^1433:4jcr^344^
 857^Donal Osgood^Arathi Basin Battlemaster^A^o^^1455:jgov^15114^
@@ -209,7 +209,7 @@ ns.NPC_DATA = [==[
 952^Brother Neals^^A^q^^1429:dqbj^3317^
 954^Kat Sampson^Leather Armor Merchant^A^vr^^1432:n0ht^1842^
 955^Sergeant De Vries^Morale Officer^A^vfq^^1429:6pkb^3338^
-956^Dorin Songblade^Armorer^A^vrCbq^^1433:75cy^3353^
+956^Dorin Songblade^Armorer^A^vrq^^1433:75cy^3353^
 957^Dane Lindgren^Journeyman Blacksmith^A^Pb^^1453:hsac^3354^b1t0:5
 958^Dawn Brightstar^Arcane Goods^A^vg^^1429:i1j9^3347^
 959^Morley Eberlein^Clothier^A^vr^^1429:i0jc^5012^
@@ -228,7 +228,7 @@ ns.NPC_DATA = [==[
 1037^Dragonmaw Battlemaster^^N^x^30^1437:epf0^4912^
 1063^Jade^^N^x^47+^1435:jfez^7975^
 1068^Gorn^^H^q^^1427:msa7^2740^
-1070^Deputy Feldon^^N^Cbq^^1433:75gp^2151^
+1070^Deputy Feldon^^N^q^^1433:75gp^2151^
 1071^Longbraid the Grim^^A^q^^1437:dv53^1671^
 1072^Roggo Harlbarrow^^A^q^^1437:dv51^1673^
 1073^Ashlan Stonesmirk^^A^q^^1437:dx53^1672^
@@ -317,7 +317,7 @@ ns.NPC_DATA = [==[
 1285^Thurman Mullby^General Goods Vendor^A^vfa^^1453:hyk1^1434^
 1286^Edna Mullby^Trade Supplier^A^v^^1453:hyjv^1440^
 1287^Marda Weller^Weapons Merchant^A^vra^^1453:hsj2^1448^
-1289^Gunther Weller^Weapons Merchant^A^vrCb^^1453:hsj4^1429^
+1289^Gunther Weller^Weapons Merchant^A^vr^^1453:hsj4^1429^
 1291^Carla Granger^Cloth Armor Merchant^A^vr^^1453:hait^1439^
 1292^Maris Granger^Skinning Trainer^A^Ps^^1453:k3hc^1449^s4t200:35
 1294^Aldric Moore^Mail Armor Merchant^A^vr^^1453:h9io^1423^
@@ -477,7 +477,7 @@ ns.NPC_DATA = [==[
 1651^Lee Brown^Fisherman^A^Piq^^1429:d7hb^3272^i2t50:0
 1652^Deathguard Burgess^^H^q^^1420:gxeg^1666^
 1661^Novice Elreth^^H^q^^1420:8lid^1593^
-1668^William MacGregor^Bowyer^A^vraCb^^1436:g1ez^3259^
+1668^William MacGregor^Bowyer^A^vra^^1436:g1ez^3259^
 1669^Defias Profiteer^Free Wheeling Merchant^A^vr^^1436:c3il^4423^
 1670^Mike Miller^Bread Merchant^A^vf^^1436:g1ey^3262^
 1671^Lamar Veisilli^Fruit Seller^A^vfq^^1433:4gcw^3382^
@@ -833,7 +833,7 @@ ns.NPC_DATA = [==[
 2790^Grand Mason Marblesten^Royal Stonecutters Union^A^q^^1455:aoo4^5410^
 2792^Gor'mul^^H^q^^1417:k69f^4048^
 2796^Faelyssa^^A^o^^1457:915x^2232^
-2798^Pand Stonebinder^First Aid Trainer^H^CbPfq^^1456:8760^2131^f2t50:0
+2798^Pand Stonebinder^First Aid Trainer^H^Pfq^^1456:8760^2131^f2t50:0
 2803^Malygen^General Goods^A^vfaq^^1448:hc76^2241^
 2804^Kurden Bloodclaw^Warsong Gulch Battlemaster^H^o^^1458:f2qp^1871^
 2805^Deneb Walker^Scrolls & Potions^A^vgPf^^1417:7igc^1506^f3b125:0
@@ -844,7 +844,7 @@ ns.NPC_DATA = [==[
 2814^Narj Deepslice^Butcher^A^vfq^^1417:cpd6^3962^
 2816^Androd Fadran^Leatherworking Supplies^A^vq^^1417:cjd1^3965^
 2817^Rigglefuzz^^N^q^^1418:bsen^7033^
-2818^Slagg^Superior Butcher^N^CbPcq^^1417:kk9f^3950^
+2818^Slagg^Superior Butcher^N^Pcq^^1417:kk9f^3950^
 2819^Tunkk^Leatherworking Supplies^H^vq^^1417:ks9l^3951^
 2820^Graud^General Goods^H^vfaq^^1417:kk91^3952^
 2821^Keena^Trade Goods^H^vq^^1417:kk94^3953^
@@ -874,7 +874,7 @@ ns.NPC_DATA = [==[
 2860^Sigrun Ironhew^^A^q^^1418:ewc1^1568^
 2861^Gorrik^Wind Rider Master^H^tq^^1418:14cg^4148^
 2878^Peria Lamenur^Pet Trainer^A^eq^^1426:czf0jqak^5040^
-2879^Karrina Mekenda^Pet Trainer^A^eCbq^^1453:iqa7^5043^
+2879^Karrina Mekenda^Pet Trainer^A^eq^^1453:iqa7^5043^
 2888^Garek^^N^q^^1418:h6f0^9752^
 2908^Grawl^General Goods^H^vfaq^^1418:0ucs^4902^
 2909^Hammertoe Grez^^A^q^^1432:adnu^4899^
@@ -987,7 +987,7 @@ ns.NPC_DATA = [==[
 3081^Wunna Darkmane^Trade Goods^H^vq^^1412:cnh6^3806^
 3083^Honor Guard^^H^q^^1456:gmejh5e4eae9^2140^
 3084^Bluffwatcher^^H^o^^1456:e2aik08egafd^2141^
-3085^Gloria Femmel^Cooking Supplies^A^vfCb^^1433:61c2^3375^
+3085^Gloria Femmel^Cooking Supplies^A^vf^^1433:61c2^3375^
 3086^Gretchen Vogel^Waitress^A^vf^^1433:4wcc^3378^
 3087^Crystal Boughman^Cooking Trainer^A^Pc^^1433:4xc6^3379^c2t50:10
 3088^Henry Chapal^Gunsmith^A^vra^^1433:57bj^3380^
@@ -1233,7 +1233,7 @@ ns.NPC_DATA = [==[
 3536^Kris Legace^Freewheeling Tradeswoman^N^vr^^1424:m9at^3643^
 3537^Zixil^Merchant Supreme^N^vr^^1424:gv5j^7133^
 3539^Ott^Weaponsmith^H^vrq^^1424:gs79^3673^
-3540^Hal McAllister^Fish Merchant^A^vfCbq^^1424:e3hf^3697^
+3540^Hal McAllister^Fish Merchant^A^vfq^^1424:e3hf^3697^
 3541^Sarah Raycroft^General Goods^A^vfaq^^1424:dofb^3696^
 3542^Jaysin Lanyda^Poisons & Reagents^A^vg^^1424:e5gf^3699^
 3543^Robert Aebischer^Superior Armorsmith^A^vr^^1424:e9fu^3698^
@@ -1283,7 +1283,7 @@ ns.NPC_DATA = [==[
 3604^Malorne Bladeleaf^Herbalist^A^Phq^^1438:g1gu^1709^h4t200:0
 3605^Nadyia Maneweaver^Journeyman Leatherworker^A^vPlq^^1438:bmdr^1719^l1t0:5
 3606^Alanna Raveneye^Journeyman Enchanter^A^Peq^^1438:a79i^1717^e1t0:5
-3607^Androl Oakhand^Fisherman^A^CbPiq^^1438:fjpz^1718^i2t50:0
+3607^Androl Oakhand^Fisherman^A^Piq^^1438:fjpz^1718^i2t50:0
 3608^Aldia^General Supplies^A^vfaq^^1438:fffw^1700^
 3609^Shalomon^Weaponsmith^A^vr^^1438:fmgk^1712^
 3610^Jeena Featherbow^Bowyer^A^vra^^1438:fjgg^1705^
@@ -1296,11 +1296,11 @@ ns.NPC_DATA = [==[
 3620^Harruk^Pet Trainer^H^eq^^1411:egc3^4296^
 3621^Kurll^Food & Drink^H^vfq^^1447:63eg^4293^
 3622^Grokor^Pet Trainer^H^e^^1435:d6ep^4295^
-3624^Zudd^Pet Trainer^N^eCb^^1434:8o81^4292^
+3624^Zudd^Pet Trainer^N^e^^1434:8o81^4292^
 3628^Steven Lohan^^A^o^^1453:edq3^1695^
 3639^Sentinel Tysha Moonblade^^A^q^^1439:b7gl^1750^
 3644^Cerellean Whiteclaw^^A^q^^1439:9yc5^1757^
-3649^Thundris Windweaver^^N^Cbq^^1439:aeb6^1770^
+3649^Thundris Windweaver^^N^q^^1439:aeb6^1770^
 3650^Asterion^^A^q^^1439:caa3^1771^
 3652^Trigore the Lasher^^N^x^19+^1413:df97^1092^
 3657^Sentinel Elissa Starbreeze^^A^q^^1439:avc3^2529^
@@ -1314,7 +1314,7 @@ ns.NPC_DATA = [==[
 3683^Kiknikle^Stylish Clothier^H^vr^^1413:bmaq^7100^
 3684^Pizznukle^Leather Armor Merchant^H^vr^^1413:bmaq^7101^
 3685^Harb Clawhoof^Kodo Mounts^H^vq^^1412:czh8^4300^
-3688^Reban Freerunner^Pet Trainer^H^eCbq^^1412:d0gk^4299^
+3688^Reban Freerunner^Pet Trainer^H^eq^^1412:d0gk^4299^
 3689^Laer Stepperunner^Food & Drink^H^vfq^^1441:5w8u^4301^
 3690^Kar Stormsinger^Kodo Riding Instructor^H^mq^^1412:d0h7^4298^
 3691^Raene Wolfrunner^^A^q^^1440:a6ds^1980^
@@ -1323,7 +1323,7 @@ ns.NPC_DATA = [==[
 3698^Bolyun^Pet Trainer^A^eq^^1440:50go^4304^
 3700^Jadenvis Seawatcher^Reagent Vendor^A^vg^^1444:8lbp^4484^
 3701^Tharnariun Treetender^^A^q^^1439:asc3^4485^
-3702^Alanndarian Nightsong^^N^Cbq^^1439:ahbb^4487^
+3702^Alanndarian Nightsong^^N^q^^1439:ahbb^4487^
 3703^Krulmoo Fullmoon^Expert Leatherworker^H^Plq^^1413:chgi^3895^l2t50:10
 3704^Mahani^Expert Tailor^H^Ptq^^1413:chgi^3896^t2t50:10
 3705^Gahroot^Butcher^H^vfq^^1413:cggi^3843^
@@ -1357,7 +1357,7 @@ ns.NPC_DATA = [==[
 3916^Shael'dryn^^A^q^^1440:evcu^2721^
 3920^Anilia^^A^q^^1440:lrcg^12064^
 3933^Hai'zan^Butcher^H^vfq^^1411:fhkh^4082^
-3934^Innkeeper Boorand Plainswind^Innkeeper^H^vfiCbq^^1413:eg8c^3881^
+3934^Innkeeper Boorand Plainswind^Innkeeper^H^vfiq^^1413:eg8c^3881^
 3935^Toddrick^Butcher^A^vf^^1429:caic^3236^
 3936^Shandris Feathermoon^General of the Sentinel Army^A^q^^1444:8fct^2035^
 3937^Kira Songshine^Traveling Baker^A^vf^^1429:d2jb^3234^
@@ -1438,7 +1438,7 @@ ns.NPC_DATA = [==[
 4177^Melea^Mail Armor Merchant^A^vr^^1457:fvlh^2226^
 4180^Ealyshia Dewwhisper^Two Handed Weapon Merchant^A^vr^^1457:guk1^2229^
 4181^Fyrenna^Food & Drink Vendor^A^vfq^^1457:j6ce^2230^
-4182^Dalmond^General Goods^A^vfaCbq^^1439:afba^4404^
+4182^Dalmond^General Goods^A^vfaq^^1439:afba^4404^
 4183^Naram Longclaw^Weaponsmith^A^vr^^1439:agb8^4408^
 4184^Geenia Sunshadow^Speciality Dress Maker^N^vr^^1450:eg96^11907^
 4185^Shaldyn^Clothier^A^vr^^1439:amb9^4402^
@@ -1448,13 +1448,13 @@ ns.NPC_DATA = [==[
 4189^Valdaron^Tailoring Supplies^A^v^^1439:alba^4401^
 4190^Kyndri^Baker^A^vfq^^1439:a9ce^4399^
 4191^Allyndia^Food & Drink Vendor^A^vfq^^1439:abc5^4403^
-4192^Taldan^Drink Vendor^A^vfCbq^^1439:a9c8^4405^
+4192^Taldan^Drink Vendor^A^vfq^^1439:a9c8^4405^
 4193^Grondal Moonbreeze^Journeyman Tailor^A^Pt^^1439:amb9^4400^t1t0:5
 4194^Ullanna^Trade Supplies^A^vq^^1439:c6l6^4409^
-4195^Tiyani^Food & Drink Vendor^A^vfCbq^^1439:c4lb^4410^
+4195^Tiyani^Food & Drink Vendor^A^vfq^^1439:c4lb^4410^
 4197^Ken'zigla^^H^q^^1413:847d^4105^
 4198^Braelyn Firehand^^H^q^^1442:crgs^2240^
-4200^Laird^Fish Vendor^A^vfCbq^^1439:a8ca^9549^
+4200^Laird^Fish Vendor^A^vfq^^1439:a8ca^9549^
 4201^Ziz Fizziks^^N^q^^1442:gehe^7156^
 4203^Ariyell Skyshadow^Weapon Merchant^A^vra^^1457:gacf^2221^
 4204^Firodren Mooncaller^Herbalism Trainer^A^Phq^^1457:dbj1^2253^h4t200:0
@@ -1498,7 +1498,7 @@ ns.NPC_DATA = [==[
 4267^Daelyshia^Hippogryph Master^A^tq^^1440:9kdd^2313^
 4276^Piznik^Venture Co.^N^q^^1442:jzgo^7157^
 4305^Kriggon Talsone^Fisherman^A^vf^^1436:a2p1^4417^
-4307^Heldan Galesong^Fisherman^A^vfCb^^1439:aafo^4415^
+4307^Heldan Galesong^Fisherman^A^vf^^1439:aafo^4415^
 4309^Gorm Grimtotem^^H^q^^1456:jl8f^4511^
 4310^Cor Grimtotem^^H^q^^1456:jm8m^4512^
 4312^Tharm^Wind Rider Master^H^tq^^1442:cjgm^2411^
@@ -1534,7 +1534,7 @@ ns.NPC_DATA = [==[
 4502^Tharg^^H^q^^1445:ae8q^3193^
 4503^Mudcrush Durtfeet^^N^q^^1445:9sao^655^
 4521^Treshala Fallowbrook^^A^q^^1457:j9ip^9055^
-4544^Krueg Skullsplitter^^N^Cbq^^1444:l4bw^4204^
+4544^Krueg Skullsplitter^^N^q^^1444:l4bw^4204^
 4549^William Montague^Banker^H^b^^1458:iccg^2655^
 4550^Ophelia Montague^Banker^H^b^^1458:i8c9^3942^
 4551^Michael Garrett^Bat Handler^H^tq^^1458:hldi^2638^
@@ -1686,7 +1686,7 @@ ns.NPC_DATA = [==[
 5089^Balos Jacken^^A^q^^1445:a1f3^3017^
 5099^Soleil Stonemantle^Banker^A^b^^1455:a8h7^3039^
 5100^Fillius Fizzlespinner^Trade Supplier^A^v^^1455:apkk^3040^
-5101^Bryllia Ironbrand^General Goods Vendor^A^vfaCb^^1455:arkl^3041^
+5101^Bryllia Ironbrand^General Goods Vendor^A^vfa^^1455:arkl^3041^
 5102^Dolman Steelfury^Weapon Merchant^A^vr^^1455:a2ie^3042^
 5103^Grenil Steelfury^Weapon Merchant^A^vr^^1455:a2ie^3043^
 5106^Bromiir Ormsen^Heavy Armor Merchant^A^vr^^1455:8tg6^3044^
@@ -1755,7 +1755,7 @@ ns.NPC_DATA = [==[
 5175^Gearcutter Cogspinner^Engineering Supplies^A^v^^1455:itc2^3118^
 5177^Tally Berryfizz^Expert Alchemist^A^Pa^^1455:iife^3124^a2t50:10
 5178^Soolie Berryfizz^Alchemy Supplies^A^v^^1455:ifff^3125^
-5188^Garyl^Tabard Vendor^H^vCb^^1454:c7kp^3128^
+5188^Garyl^Tabard Vendor^H^v^^1454:c7kp^3128^
 5189^Thrumn^Tabard Vendor^H^v^^1456:achj^3129^
 5190^Merill Pleasance^Tabard Vendor^H^v^^1458:j8ce^3130^
 5191^Shalumon^Tabard Vendor^A^v^^1457:ji6g^3131^
@@ -1842,7 +1842,7 @@ ns.NPC_DATA = [==[
 5591^Dar^^H^q^^1435:cffw^3508^
 5592^Tok'Kar^^H^q^^1435:mlmi^3511^
 5593^Katar^^H^q^^1435:namc^3519^
-5594^Alchemist Pestlezugg^Alchemy Supplies^N^vCbq^^1446:e57i^7215^
+5594^Alchemist Pestlezugg^Alchemy Supplies^N^vq^^1446:e57i^7215^
 5595^Ironforge Guard^^A^o^^1455:fodt5slj94hn^3524^
 5598^Atal'ai Exile^^N^q^^1425:9fkv^6590^
 5599^Kon Yelloweyes^^H^q^^1456:gwld^3550^
@@ -2042,7 +2042,7 @@ ns.NPC_DATA = [==[
 6298^Thelgrum Stonehammer^Mining Supplier^A^vq^^1439:ambf^5020^
 6299^Delfrum Flintbeard^Journeyman Blacksmith^A^Pbq^^1439:ambe^5021^b1t0:5
 6300^Elisa Steelhand^Blacksmithing Supplies^A^vrq^^1439:ambg^5022^
-6301^Gorbold Steelhand^General Trade Supplier^A^vCbq^^1439:albg^5023^
+6301^Gorbold Steelhand^General Trade Supplier^A^vq^^1439:albg^5023^
 6306^Helene Peltskinner^Skinner^A^Psq^^1429:cvhb^5365^s4t200:35
 6328^Dannie Fizzwizzle^Demon Trainer^A^v^^1426:d5ew^5042^
 6367^Donni Anthania^Crazy Cat Lady^A^v^^1429:caeu^5086^
@@ -2104,7 +2104,7 @@ ns.NPC_DATA = [==[
 6739^Innkeeper Bates^Innkeeper^H^vfiq^^1421:c0bh^7633^
 6740^Innkeeper Allison^Innkeeper^A^vfiq^^1453:gukv^5444^
 6741^Innkeeper Norman^Innkeeper^H^vfiq^^1458:isao^5449^
-6746^Innkeeper Pala^Innkeeper^H^vfiCbq^^1456:cphu^5487^
+6746^Innkeeper Pala^Innkeeper^H^vfiq^^1456:cphu^5487^
 6747^Innkeeper Kauth^Innkeeper^H^vfiq^^1412:csht^5486^
 6749^Erma^Stable Master^A^s^^1429:bxib^9257^
 6766^Ravenholdt Guard^Assassin's League^N^q^^1424:m94dlg5ln751^6573^
@@ -2187,7 +2187,7 @@ ns.NPC_DATA = [==[
 7731^Innkeeper Jayka^Innkeeper^H^vfiq^^1442:d7h8^6551^
 7733^Innkeeper Fizzgrimble^Innkeeper^N^vfiq^^1446:el7r^7346^
 7736^Innkeeper Shyria^Innkeeper^A^vfiq^^1444:8lc2^6553^
-7737^Innkeeper Greul^Innkeeper^H^vfiCbq^^1444:ktck^6554^
+7737^Innkeeper Greul^Innkeeper^H^vfiq^^1444:ktck^6554^
 7740^Gracina Spiritmight^^A^q^^1457:bqnq^6840^
 7744^Innkeeper Thulfram^Innkeeper^A^vfiq^^1425:3sbm^6568^
 7763^Curgle Cranklehop^^N^q^^1446:ek7h^6881^
@@ -2201,7 +2201,7 @@ ns.NPC_DATA = [==[
 7774^Shay Leafrunner^^A^q^^1444:am2w^6985^
 7775^Gregan Brewspewer^^N^vq^^1444:cj73^6995^
 7776^Talo Thornhoof^^H^q^^1444:l6c6^6996^
-7777^Rok Orhan^^N^Cbq^^1444:ksc7^6993^
+7777^Rok Orhan^^N^q^^1444:ksc7^6993^
 7778^Doran Steelwing^^A^q^^1425:3pbz^6845^
 7780^Rin'ji^Witherbark Troll^H^q^^1425:8jd1^6485^
 7783^Loramus Thalipedes^^N^q^^1447:gwig^6879^
@@ -2230,7 +2230,7 @@ ns.NPC_DATA = [==[
 7869^Brumn Winterhoof^Master Elemental Leatherworker^H^Plq^^1417:7vcj^6918^lSq225:40
 7870^Caryssia Moonhunter^Tribal Leatherworking Trainer^A^Plq^^1444:oucy^6919^lSq225:40
 7871^Se'Jib^Master Tribal Leatherworker^H^Plq^^1434:a59h^7042^lSq225:40
-7875^Hadoken Swiftstrider^^N^Cbq^^1444:ktbt^6983^
+7875^Hadoken Swiftstrider^^N^q^^1444:ktbt^6983^
 7876^Tran'rek^^N^q^^1446:ec7g^11379^
 7877^Latronicus Moonspear^^A^q^^1444:8gct^6988^
 7878^Vestia Moonspear^^A^q^^1444:8dcj^6986^
@@ -2291,7 +2291,7 @@ ns.NPC_DATA = [==[
 8140^Brother Karman^Paladin Trainer^A^C2q^^1445:iqd6^7356^
 8141^Captain Evencane^Warrior Trainer^A^C1q^^1445:ivdf^11037^
 8142^Jannos Lighthoof^Druid Trainer^H^Cbq^^1444:l4br^7357^
-8143^Loorana^Food & Drink^H^vfCbq^^1444:kzc6^7358^
+8143^Loorana^Food & Drink^H^vfq^^1444:kzc6^7358^
 8144^Kulleg Stonehorn^Skinning Trainer^H^Psq^^1444:kpby^7360^s4t200:35
 8145^Sheendra Tallgrass^Trade Supplies^H^vq^^1444:kqbw^7359^
 8146^Ruw^Herbalism Trainer^H^Ph^^1444:l4c2^7361^h4t200:0
@@ -2345,7 +2345,7 @@ ns.NPC_DATA = [==[
 8302^Deatheye^^N^x^49^1419:dy5rdh5nd265cs5ocs4yc86yck7uc37rcd8e^2174^
 8303^Grunter^^N^x^50^1419:fl8nek81f17yg17ogt78h27uhl7thd8agh7yfv98^8870^
 8304^Dreadscorn^^N^x^57^1419:b49kcgawbuby^7844^
-8305^Kixxle^Potions & Herbs^N^vCbq^^1437:dxaj^7529^
+8305^Kixxle^Potions & Herbs^N^vq^^1437:dxaj^7529^
 8306^Duhng^Cook^H^Pcq^^1413:fd8u^7530^c2t50:10
 8307^Tarban Hearthgrain^Baker^H^vfq^^1413:fb8x^7531^
 8308^Alenndaar Lapidaar^Hunter Trainer^A^C3q^^1440:51gm^7538^
@@ -2355,7 +2355,7 @@ ns.NPC_DATA = [==[
 8359^Ahanu^Leather Armor Merchant^H^vrq^^1456:cofi^7623^
 8360^Elki^Mail Armor Merchant^H^vr^^1456:cjfn^7624^
 8361^Chepi^Reagent Vendor^H^vg^^1456:bufl^7625^
-8362^Kuruk^General Goods Vendor^H^vfaCbq^^1456:auhu^7626^
+8362^Kuruk^General Goods Vendor^H^vfaq^^1456:auhu^7626^
 8363^Shadi Mistrunner^Trade Goods Supplier^H^vq^^1456:b8hn^7628^
 8364^Pakwa^Bag Vendor^H^vq^^1456:auhu^7627^
 8379^Archmage Xylem^^N^q^^1447:84b6^7591^
@@ -2406,7 +2406,7 @@ ns.NPC_DATA = [==[
 8665^Shylenai^Owl Trainer^A^v^^1457:jecm^7934^
 8666^Lil Timmy^Boy with kittens^A^vq^^1453:gyci^7935^
 8669^Auctioneer Tolon^^A^h^^1457:foee^7997^
-8670^Auctioneer Chilton^^A^hCb^^1453:gyjt^7991^
+8670^Auctioneer Chilton^^A^h^^1453:gyjt^7991^
 8671^Auctioneer Buckler^^A^h^^1455:6mjy^7990^
 8672^Auctioneer Leeka^^H^h^^1458:irek^7995^
 8673^Auctioneer Thathung^^H^h^^1454:fjhf^8001^
@@ -2454,7 +2454,7 @@ ns.NPC_DATA = [==[
 9118^Larion^^H^q^^1441:4jkz^8413^
 9119^Muigin^^A^q^^1441:3xl7^8430^
 9177^Oralius^^A^q^^1428:nij0^8872^
-9179^Jazzrik^Blacksmithing Supplies^N^vrCbq^^1418:brem^13050^
+9179^Jazzrik^Blacksmithing Supplies^N^vrq^^1418:brem^13050^
 9238^Quentin^^A^q^^1441:lrkr^8449^
 9270^Williden Marshal^^N^q^^1449:c721^8474^
 9271^Hol'anyee Marshal^^N^q^^1449:c721^8476^
@@ -2554,10 +2554,10 @@ ns.NPC_DATA = [==[
 10078^Terrorspark^^N^x^55^1428:bncxbrcfcrc3dnbzj08qhoaie8bx^1018^
 10079^Brave Moonhorn^^H^q^^1441:8y66^9898^
 10085^Jaelysia^Stable Master^A^s^^1439:aecb^9294^
-10086^Hesuwa Thunderhorn^Pet Trainer^H^eCbq^^1456:f4n9^9337^
-10088^Xao'tsu^Pet Trainer^H^eCbq^^1454:ii45^9336^
-10089^Silvaria^Pet Trainer^A^eCbq^^1457:bs2f^9339^
-10090^Belia Thundergranite^Pet Trainer^A^eCbq^^1455:jonq^9338^
+10086^Hesuwa Thunderhorn^Pet Trainer^H^eq^^1456:f4n9^9337^
+10088^Xao'tsu^Pet Trainer^H^eq^^1454:ii45^9336^
+10089^Silvaria^Pet Trainer^A^eq^^1457:bs2f^9339^
+10090^Belia Thundergranite^Pet Trainer^A^eq^^1455:jonq^9338^
 10118^Nessa Shadowsong^Fishing Supplies^A^vq^^1438:fmpp^9344^
 10119^Volchan^^N^x^60+^1428:knai^12232^
 10136^Chemist Fuely^^H^q^^1458:d7kd^9353^
@@ -2583,7 +2583,7 @@ ns.NPC_DATA = [==[
 10293^Dulciea Frostmoon^Cloth Armor Merchant^A^vr^^1444:8kc0^9822^
 10300^Ranshalla^^A^q^^1452:hjgj^9775^
 10301^Jaron Stoneshaper^Explorers' League^A^q^^1452:eh8g^9773^
-10302^Krakle^^N^Cbq^^1449:8le0^9777^
+10302^Krakle^^N^q^^1449:8le0^9777^
 10303^Storm Shadowhoof^^N^q^^1452:h7ao^9776^
 10304^Aurora Skycaller^^N^q^^1423:cx4g^9754^
 10305^Umi Rumplesnicker^^N^q^^1452:gxah^9780^
@@ -2657,7 +2657,7 @@ ns.NPC_DATA = [==[
 10878^Herald Moonstalker^^A^q^^1457:hqf6^10185^
 10879^Harbinger Balthazad^^H^q^^1458:hrc9^10187^
 10880^Warcaller Gorlach^^H^q^^1454:deid^10186^
-10881^Bluff Runner Windstrider^^H^Cbq^^1456:c0g0^10188^
+10881^Bluff Runner Windstrider^^H^q^^1456:c0g0^10188^
 10897^Sindrayl^Hippogryph Master^A^tq^^1450:dcim^10196^
 10918^Lorax^^N^q^^1452:hqki^11513^
 10920^Kelek Skykeeper^Emerald Circle^N^q^^1448:e7mq^10649^
@@ -2814,7 +2814,7 @@ ns.NPC_DATA = [==[
 11749^Feran Strongwind^^H^q^^1440:jfjx^11688^
 11750^Ganoosh^^H^q^^1458:cehb^11694^
 11751^Rilan Howard^^H^q^^1452:g73l^11674^
-11752^Blaise Montgomery^^N^Cbq^^1444:ktc8^11693^
+11752^Blaise Montgomery^^N^q^^1444:ktc8^11693^
 11753^Gogo^^N^q^^1452:h0aq^11675^
 11754^Meggi Peppinrocker^^N^q^^1452:gvam^11676^
 11755^Harlo Wigglesworth^^N^q^^1452:gzao^11679^
@@ -2855,7 +2855,7 @@ ns.NPC_DATA = [==[
 11864^Tammra Windfield^^H^q^^1442:d7g8^11796^
 11865^Buliwyf Stonehand^Weapon Master^A^wq^^1455:h2ot^11806^
 11866^Ilyenia Moonfire^Weapon Master^A^wq^^1457:fzcx^11802^
-11867^Woo Ping^Weapon Master^A^wCb^^1453:hqj6^11804^
+11867^Woo Ping^Weapon Master^A^w^^1453:hqj6^11804^
 11868^Sayoc^Weapon Master^H^wq^^1454:mn5e^11801^
 11869^Ansekhwa^Weapon Master^H^wq^^1456:bhh9^11803^
 11870^Archibald^Weapon Master^H^wq^^1458:fw94^11805^
@@ -2887,7 +2887,7 @@ ns.NPC_DATA = [==[
 12027^Tukk^General Goods Vendor^H^vfaq^^1443:6yjy^12039^
 12028^Lah'Mawhani^Trade Supplies^H^vq^^1443:6fjy^12042^
 12029^Narianna^Bowyer^N^vra^^1450:etbv^12040^
-12030^Malux^Skinning Trainer^H^CbPsq^^1443:6hje^12041^s4t200:35
+12030^Malux^Skinning Trainer^H^Psq^^1443:6hje^12041^s4t200:35
 12031^Mai'Lahii^Fishing Supplies^H^vq^^1443:6bk1^12037^
 12032^Lui'Mala^Fisherman^H^Piq^^1443:6ck4^12038^i2t50:0
 12033^Wulan^Cooking Supplies^H^vfPcq^^1443:7aje^12036^c3b125:0
@@ -2975,7 +2975,7 @@ ns.NPC_DATA = [==[
 12959^Nergal^General Goods Vendor^N^vfaq^^1449:c126^13729^
 12960^Christi Galvanis^General Goods^A^vfaq^^1443:ii1x^12916^
 12961^Kil'Hiwana^Fisherman^H^Piq^^1440:319d^12038^i2t50:0
-12962^Wik'Tar^Fish Merchant & Supplies^H^vfCbq^^1440:399h^4094^
+12962^Wik'Tar^Fish Merchant & Supplies^H^vfq^^1440:399h^4094^
 12996^Mounted Ironforge Mountaineer^^A^o^^1426:i319jq8ojj7e^1598^
 13000^Gnome Engineer^^A^o^^1426:js7njr71^12940^
 13076^Dun Morogh Mountaineer^^A^o^^1426:nheaixfn8cci^1598^

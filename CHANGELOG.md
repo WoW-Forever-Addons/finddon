@@ -1,5 +1,9 @@
 # Changes
 
+## 0.7.7
+
+- **Druid trainers:** the search for druid trainers no longer lists 48 NPCs who teach no druids (pet trainers, first aid trainers, vendors, innkeepers). A source listed them wrongly; Finddon now checks it against a second one.
+
 ## 0.7.6
 
 - **Data update:** NPCs and vendor goods from the latest sources (All The Things of 12 December, ForeverDB 0.90.1) and from what our players saw.
