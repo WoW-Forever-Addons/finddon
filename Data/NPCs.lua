@@ -3992,5 +3992,5 @@ ns.NPC_DATA = [==[
 9503533^Icebellow Anvil^Naxxramas^N^n^^1423:9i5e^162^
 270581^Fyrenz Vishonar^^A^d^^1453:ddnh^^
 8900001^Mon'ye^^H^d^^1454:cuew^^
-8900002^Thaldris^^N^d^^1416:4ygu^^
+270513^Spellweaver Thaldris^Transmogrifier^N^d^^1416:4ygt^^
 ]==]

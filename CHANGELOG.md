@@ -1,5 +1,9 @@
 # Changes
 
+## 0.7.8
+
+- **Spellweaver Thaldris:** the transmogrifier in Dalaran now shows the real name, title and NPC ID.
+
 ## 0.7.7
 
 - **Druid trainers:** the search for druid trainers no longer lists 48 NPCs who teach no druids (pet trainers, first aid trainers, vendors, innkeepers). A source listed them wrongly; Finddon now checks it against a second one.
