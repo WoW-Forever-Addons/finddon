@@ -1,5 +1,9 @@
 # Changes
 
+## 0.7.9
+
+- **Data update:** NPCs and vendor goods from All The Things of 15 December and our players' latest recordings.
+
 ## 0.7.8
 
 - **Spellweaver Thaldris:** the transmogrifier in Dalaran now shows the real name, title and NPC ID.

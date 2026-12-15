@@ -7,7 +7,7 @@
 -- One line per item: item^name^group^vendors^vendors with limited supply^price^stack  (vendors: NPC ids, four base 36
 -- digits each; groups: Data.lua; price: copper for one purchase of `stack` pieces, empty = no price in money known)
 local _, ns = ...
-ns.GOODS_COUNT = 2583
+ns.GOODS_COUNT = 2586
 ns.GOODS_DATA = [==[
 25^Worn Shortsword^^5eg0^^35^
 35^Bent Staff^^5eg0^^47^
@@ -1508,6 +1508,8 @@ ns.GOODS_DATA = [==[
 22771^Pattern: Bramblewood Helm^z^^0bst^50000^
 23160^Friendship Bread^b^0b5e0crj^^4000^5
 23161^Freshly-Squeezed Lemonade^d^0b5e0crj^^4000^5
+34262^Pattern: Winter Boots^z^0ad5^^^
+34319^Pattern: Red Winter Clothes^z^0ad5^^^
 213565^Entomology Starter Kit^^4nr8^^5000^
 226775^Feralheart Wraps^^4xpr^^78502^
 226782^Feralheart Bindings^^4xpr^^80566^
@@ -2592,4 +2594,5 @@ ns.GOODS_DATA = [==[
 285362^Red Wine Glass^^0oy9^^50000^
 287063^Serrated Knife^^^00xa010202br02mq037x03jw03ya5imm^3612^
 289560^Formula: Enchant Boots - Speed^z^5bif5i3g^^^
+293714^Damaged Undermine Supply Crate^^4vt9^^^
 ]==]
