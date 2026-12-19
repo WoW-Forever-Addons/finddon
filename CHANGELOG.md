@@ -1,5 +1,9 @@
 # Changes
 
+## 0.7.10
+
+- **Data update:** NPCs and vendor goods from All The Things of 19 December, ForeverDB 0.91.2 and our players' latest recordings.
+
 ## 0.7.9
 
 - **Data update:** NPCs and vendor goods from All The Things of 15 December and our players' latest recordings.
