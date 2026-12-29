@@ -1,5 +1,10 @@
 # Changes
 
+## 0.7.11
+
+- **Data update:** NPCs and vendor goods from All The Things of 29 December, ForeverDB 0.95.0 and our players' latest recordings (46 more vendors with their goods).
+- **Druid trainers:** three new Forever NPCs that teach no class are no longer listed as druid trainers (a pet trainer, a quartermaster and a profession trainer).
+
 ## 0.7.10
 
 - **Data update:** NPCs and vendor goods from All The Things of 19 December, ForeverDB 0.91.2 and our players' latest recordings.
