@@ -25,6 +25,8 @@ local PAGES = {
     -- (20.11.2026, Daniel: the same option in every Don addon) the choice "Window style" with "Don look" and
     -- "Blizzard look" from DonCore (Settings minor 6, ns.LookOption: name, entries and tooltip in the game's language)
     ns.LookOption({ addon = "Finddon", onChange = function() if ns.WindowReset then ns.WindowReset() end end }),
+    -- (01.01.2027) the note at the start of the game when a newer version is out (DonCore Settings 9, module Version)
+    ns.VersionOption({ addon = "Finddon" }),
     { key = "otherSide", name = "Show the other faction", tip = "Also lists NPCs that only serve the other faction.", onChange = Rerun },
     { key = "eventNPCs", name = "Show event NPCs", tip = "Also lists NPCs that are only there during a world event, such as the Feast of Winter Veil or the Darkmoon Faire.", onChange = Rerun },
     ns.MinimapOption(),

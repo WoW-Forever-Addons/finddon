@@ -1,5 +1,9 @@
 # Changes
 
+## 0.7.12
+
+- **Note about a newer version:** at the start of the game one line in the chat tells you when another player has a newer version of Finddon. A switch in the options turns it off.
+
 ## 0.7.11
 
 - **Data update:** NPCs and vendor goods from All The Things of 29 December, ForeverDB 0.95.0 and our players' latest recordings (46 more vendors with their goods).
